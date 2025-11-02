@@ -13,5 +13,4 @@ const shuffle = array => {
 	}
 	return array
 }
-
 export { decodeHtml, shuffle }

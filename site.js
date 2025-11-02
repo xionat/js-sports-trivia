@@ -15,7 +15,6 @@ const nextQuestionElement = document.querySelector('#nextQuestion')
 			const fetchResponse = await fetch('https://opentdb.com/api.php?amount=1&category=21&difficulty=easy&type=multiple');
 			const json = await fetchResponse.json();
 	
-			// This is for the question, correct answer, and incorrect answers
 			const { question, correct_answer: correct, incorrect_answers: incorrect } = json.results[0];
 			const answers = shuffle([...incorrect, correct]); // Shuffle answers
 	
